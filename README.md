@@ -20,6 +20,17 @@ I'm a passionate developer and a budding competitve programmer interested in AI.
 - 👯 I’m looking to collaborate on projects that dive deep into AI and machine learning
 - 📫 How to reach me: ipsit.das1@gmail.com
 
+## Commit activity
+
+<a href="https://icode100.github.io/#stats">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icode100/icode100.github.io/main/data/commits-dark.svg">
+    <img width="100%" alt="My daily commits across public repositories over the past year. View earlier years on my portfolio." src="https://raw.githubusercontent.com/icode100/icode100.github.io/main/data/commits-light.svg">
+  </picture>
+</a>
+
+[Explore earlier years](https://icode100.github.io/#stats)
+
 ## 🛠 Languages, Technologies And Tools
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
