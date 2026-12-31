@@ -12,13 +12,8 @@
 
 ## About Me
 
-I'm a passionate developer and a budding competitve programmer interested in AI. I love working on open-source projects and contributing to the developer community.
+I am NOT a developer but an engineer. I don't like to just develop, I love to solve problems. I love to ponder deeper into problems and find solutions to them and implement them and ship them fast with AI
 
-- 🔭 I’m currently interested in machine learning.
-- ⚒️ I am currently working on project related to Knowledge Graph Completion.
-- 🌱 I’m currently learning computer science and engineering.
-- 👯 I’m looking to collaborate on projects that dive deep into AI and machine learning
-- 📫 How to reach me: ipsit.das1@gmail.com
 
 ## Commit activity
 
